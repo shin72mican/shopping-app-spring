@@ -14,11 +14,11 @@ import com.app.shopping.mapper.ItemsMapper;
 @CrossOrigin(origins = "http://localhost:5173/")
 public class ItemController {
 	@Autowired
-	ItemsMapper ptemsMapper;
+	ItemsMapper itemsMapper;
 	
 	@GetMapping("/items")
 	public List<Items> items() {
-		List<Items> items = ptemsMapper.findAll();
+		List<Items> items = itemsMapper.findAll();
 		System.out.println(items);
 		return items;
 	}

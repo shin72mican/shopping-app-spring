@@ -1,0 +1,5 @@
+spring.jpa.database=POSTGRESQL
+spring.datasource.url=jdbc:postgresql://localhost:5432/データベース名
+spring.datasource.username=ユーザ名
+spring.datasource.password=パスワード
+
